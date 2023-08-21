@@ -1,4 +1,4 @@
-**Membros do grupo: **
+<b>MEMBROS DO GRUPO
 
 * Gabriel Neri - 32366851 - 32366851@mackenzista.com.br
 * Cauê Lemos - 32315104 - 32315104@mackenzista.com.br 
