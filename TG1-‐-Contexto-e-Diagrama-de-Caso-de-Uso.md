@@ -1,0 +1,1 @@
+[Diagrama](https://lucid.app/lucidchart/81fbae8d-3867-40ff-a867-cb4257879834/edit?viewport_loc=-592%2C-138%2C2478%2C1216%2CVjMd39PQffTe&invitationId=inv_52900e0b-176c-454a-afb8-03139ed888fa)
