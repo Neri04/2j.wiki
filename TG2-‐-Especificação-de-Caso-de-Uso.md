@@ -21,66 +21,11 @@ MEMBROS DO GRUPO
 
 > **Pontos de Inclusão** - UC04 (Logar no aplicativo)
 
+***
+**Fluxo Principal**
 
+1. O usuário  insere os seus dados e calcula o IMC - 1.1 O sistema calcula o IMC 
 
+2. O usuário clica em "Começar corrida"- 2.1  O sistema começa a contar os passos, distância e calorias
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+3. O usuário clica em "Encerrar corrida" - 3.1 O sistema mostra uma tela com o total de passos, distância percorrida e calorias gastas e encerra a corrida
