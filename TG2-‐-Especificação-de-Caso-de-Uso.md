@@ -9,9 +9,17 @@ MEMBROS DO GRUPO
 ***
 **Especificação de caso de uso**
 
-> Nome - Assitência na perda de peso do usuário
+> Nome - Assistência na perda de peso do usuário
 
+> Atores - Usuário
 
+> Sumário - Basta o indivíduo inserir o seu peso, idade, altura e IMC (que pode ser facilmente calculado) e nosso aplicativo irá contar a quantidade de calorias que foram gastas e um contador para quantos passos o indivíduo teve no total e a distância percorrida.
+
+> Pré-condição - O usuário deve estar com a localização do celular ligada para que o contador de passos funcione corretamente e inserir os seus dados (peso e altura) para o IMC e a perda de calorias serem calculados corretamente.
+
+> Pós-condição - Será apresentado na tela do usuário, uma página com o total de passos, distância percorrida e calorias perdidas.
+
+> Pontos de Inclusão - UC04 (Logar no aplicativo)
 
 
 
