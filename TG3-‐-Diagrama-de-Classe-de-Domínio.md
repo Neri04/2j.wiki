@@ -1,0 +1,1 @@
+[Diagrama de Classe de Dominío](https://lucid.app/lucidchart/7e78134b-3cb8-4fd1-ba74-b6f14b926c1d/edit?viewport_loc=642%2C-176%2C1239%2C608%2C0_0&invitationId=inv_9f54f0de-40a7-481b-8fe5-a6f766bf9b2a)
